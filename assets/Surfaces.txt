@@ -1,0 +1,40 @@
+APEX Riviera 2.2.1 | Trackside assets
+Open data for Monza and the license are in MIT-Monza.txt.
+
+The following images are CC0, sourced from Poly Haven.
+https://polyhaven.com/license
+
+Asphalt Track by Dimitrios Savva (diffuse, OpenGL normals and roughness)
+https://polyhaven.com/a/asphalt_track
+
+Asphalt Pit Lane by Dimitrios Savva
+https://polyhaven.com/a/asphalt_pit_lane
+
+Grass Ground by Charlotte Baglioni
+https://polyhaven.com/a/grass_ground
+
+Gravel Floor 02 by Dimitrios Savva and Jenelle van Heerden
+https://polyhaven.com/a/gravel_floor_02
+
+Clean Asphalt and the three sky panoramas
+https://polyhaven.com/a/clean_asphalt
+https://polyhaven.com/a/industrial_sunset_puresky
+https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
+https://polyhaven.com/a/kloppenheim_01_puresky
+
+Tree branch photographs 10, 17 and 30 from paramecij's vegetation
+base texture pack on OpenGameArt (CC0) are used in the canopy atlas.
+https://opengameart.org/content/paramecijs-vegetation-base-texture-pack
+
+The generated grandstand artwork (tifosi.png) and the four mature tree
+cutouts (woodland.png) are original synthetic game textures. They do not
+represent identified spectators or surveyed vegetation.
+
+Standing fans (supporters.png) use original synthetic artwork depicting
+anonymous spectators.
+
+All 22 gallery photographs of the 2026 Chinese Grand Prix are by Liauzh,
+licensed under CC BY 4.0. Each photo in Photography has a matching JSON
+with its title, credit, Wikimedia Commons source and license link.
+Originals and Wikimedia Commons 1920-pixel resizes are used.
+https://creativecommons.org/licenses/by/4.0/

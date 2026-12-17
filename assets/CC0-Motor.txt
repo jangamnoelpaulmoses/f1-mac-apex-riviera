@@ -1,0 +1,13 @@
+Motor.pcm
+
+Derived from "motor.wav" by lmnmrn, 16 August 2013.
+The author identifies the original as an F1 engine ignition recorded with a RODE NTG-2 microphone.
+Source: https://freesound.org/people/lmnmrn/sounds/197219/
+Public HQ preview used: https://cdn.freesound.org/previews/197/197219_3656735-hq.mp3
+License: Creative Commons CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Only the 6.98–7.14 second section of the recording is used. The asset is a
+mono, band-limited, phase-averaged and crossfaded 120 ms loop normalized
+to 16-bit little-endian PCM at 48 kHz. The in-game synthesizer pitch-tracks
+this layer alongside the exhaust, gearbox, turbo and crank harmonics.
