@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleExecutable</key><string>Apex</string>
+<key>CFBundleName</key><string>APEX</string>
+<key>CFBundleDisplayName</key><string>APEX Riviera 2.2.1</string>
+<key>CFBundleIconFile</key><string>Apex</string>
+<key>CFBundleIdentifier</key><string>local.riviera.apex.grid26p1</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>7</string>
+<key>CFBundleShortVersionString</key><string>2.2.1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.racing-games</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+<key>NSLocalNetworkUsageDescription</key><string>Host or join a private race with another Mac on your local network.</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>
