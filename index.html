@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>Apex / Riviera GP</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101521;color:white;font:600 16px -apple-system,Arial;overflow:hidden}canvas{display:block}section,#pause,.hud{position:absolute;inset:0}section{background:linear-gradient(90deg,#070e1af7,#070e1ac9 31%,transparent 66%);padding:7vh 7vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}small{font:bold 13px monospace;letter-spacing:3px;color:#c5fa38}h1{font:italic 1000 min(14vw,23vh)/.85 Arial;letter-spacing:-.09em;margin:3vh 0}h2{font:italic 900 4vh Arial;margin:0 0 4vh}button{cursor:pointer;border:none;color:white;background:#202936dc;font:bold 16px Arial;padding:16px 25px;margin:3px 4px 3px 0;border-radius:5px}button:first-child,button:hover{background:#c5fa38;color:#111}p{font:14px/2 monospace;color:#dae3f0}.hud{pointer-events:none;padding:3vh 3%;font:italic bold 20px Arial;text-shadow:0 2px 6px black}.speed{position:absolute;bottom:5%;right:6%;background:#091023da;padding:12px 24px;border-bottom:5px solid #c5fa38}.speed b{font-size:52px}#pause{display:grid;place-items:center;font:italic 900 10vh Arial;pointer-events:none}svg{position:absolute;bottom:4%;left:4%;width:min(22%,220px);filter:drop-shadow(0 2px 3px black)}[hidden]{display:none!important}
+</style>
+<div id="ui"></div><div id="pause"></div>
+<section id="menu"><small>01 &nbsp; / &nbsp; FORMULA SERIES</small><h1>APEX</h1><h2 id="heading">Riviera Grand Prix</h2>
+<div><button onclick="start(1)">Solo race ↗</button><button onclick="start(2)">Two players ↗</button></div>
+<p>3 LAPS &nbsp; / &nbsp; 10 CARS &nbsp; / &nbsp; SUNSET<br>P1 &nbsp; W A S D &nbsp; · &nbsp; P2 &nbsp; ↑ ← ↓ →<br>C Camera · P Pause · M Audio · Esc Menu<br>F Fullscreen · R Restart</p></section>
+<script src="three.js"></script><script src="game.js"></script>

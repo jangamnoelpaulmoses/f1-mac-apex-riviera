@@ -1,0 +1,19 @@
+# Local macOS files and build output
+.DS_Store
+/*.app/
+/*.zip
+/*.zip.sha256
+/.test/
+node_modules/
+
+# Historical screenshots and full-size gameplay recordings
+/Previews/*.png
+/Previews/2.0/
+/Previews/2.1/
+/Previews/**/*.mp4
+!/Previews/2.2/OnTrack-web.mp4
+
+# Local configuration
+.env
+.env.*
+!.env.example
